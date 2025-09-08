@@ -1,0 +1,102 @@
+.contacto-container {
+  padding: 20px;
+}
+
+.contacto-main {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+
+.form-contacto {
+  flex: 2;
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #c3b9ae;
+  border-radius: 10px;
+}
+
+.form-contacto h2 {
+  margin-bottom: 10px;
+  color: #5C4033;
+}
+
+.form-contacto p {
+  margin-bottom: 20px;
+}
+
+.form-contacto label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form-contacto input,
+.form-contacto textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+.form-contacto button {
+  margin-top: 15px;
+  background-color: #8B5E3C;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-contacto button:hover {
+  background-color: #5C4033;
+}
+
+.info-contacto {
+  flex: 1;
+  background-color: #eadac0;
+  padding: 20px;
+  border-radius: 10px;
+  color: #3e2d1c;
+}
+
+.info-contacto h3 {
+  margin-bottom: 15px;
+  color: #5C4033;
+}
+
+.info-contacto p {
+  margin: 10px 0;
+}
+
+
+footer {
+  background-color: #5C4033;
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+  margin-top: 30px;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-links li a {
+  color: #DCC7B2;
+  text-decoration: none;
+}
+
+.footer-links li a:hover {
+  text-decoration: underline;
+}

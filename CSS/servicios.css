@@ -1,0 +1,89 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.servicios-main {
+  background-color: #f9f6f1;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.servicios-main h2 {
+  color: #5C4033;
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.servicio-card {
+  background-color: #fff8f0;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(90, 64, 50, 0.1);
+  border: 1px solid #e0d2c0;
+  max-width: 280px;
+  transition: transform 0.3s;
+}
+
+.servicio-card:hover {
+  transform: translateY(-5px);
+}
+
+.servicio-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.servicio-card h3 {
+  color: #8B5E3C;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.servicio-card p {
+  font-size: 0.95em;
+  color: #3e2d1c;
+}
+
+footer {
+  background-color: #5C4033;
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+  margin-top: 30px;
+  padding: 20px;
+
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-links li a {
+  color: #DCC7B2;
+  text-decoration: none;
+}
+
+.footer-links li a:hover {
+  text-decoration: underline;
+}
+
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+ <html lang="es">
+  <head> 
+    <meta charset="UTF-8" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/> 
+    <title>Catálogo | Librisfera</title> 
+    <link rel="stylesheet" href="CSS/index.css" /> 
+    <link rel="stylesheet" href="CSS/catalogo.css" /> 
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet"> 
+  </head> 
+  <body> 
+    <script src="JS/catalogo.js"></script> 
+    <header> <div class="logo"> 
+      <img src="Multimedia/IMG/Logo.png" alt="Logo de Librisfera" /> 
+      <h1>Librisfera</h1> 
+    </div> 
+    <nav> 
+      <ul class="nav-links"> 
+        <li><a href="index.html">Inicio</a></li> 
+        <li><a href="catalogo.html" class="activo">Catálogo</a></li> 
+        <li><a href="servicios.html">Servicios</a></li> 
+        <li><a href="nosotros.html">Sobre Nosotros</a></li> 
+        <li><a href="contacto.html">Contacto</a></li> 
+      </ul> 
+    </nav> 
+  </header> 
+  <div class="container"> 
+    <aside class="sidebar"> 
+      <h3>Explora Librisfera</h3>
+      <ul> 
+        <li><a href="index.html">Inicio</a></li> 
+        <li><a href="servicios.html">Servicios</a></li> 
+        <li><a href="nosotros.html">Sobre Nosotros</a></li> 
+        <li><a href="contacto.html">Contacto</a></li> 
+      </ul> 
+    </aside> 
+    <main> 
+      <section class="catalogo"> 
+        <h2>Catálogo de libros</h2> <!-- Mensaje de carga --> 
+        <p id="loading">Cargando...</p> <!-- Aquí inyectará JS las tarjetas --> 
+        <div id="catalogo-container" class="grid-catalogo"></div> 
+      </section> 
+    </main> 
+  </div> 
+  <footer> 
+    <p>© 2025 Librisfera. Todos los derechos reservados.</p> 
+    <ul class="footer-links"> 
+      <li><a href="Multimedia/DOCs/Términos y Condiciones de Uso – Librisfera.pdf">Términos y condiciones</a></li> 
+      <li><a href="Multimedia/DOCs/Política de Privacidad – Librisfera.pdf">Política de uso de datos</a></li> 
+      <li><a href="Multimedia/DOCs/Libro de Reclamaciones Virtual.pdf">Libro de Reclamaciones</a></li> 
+      <li><a href="#">Facebook</a></li> 
+      <li><a href="#">Instagram</a></li> 
+    </ul> 
+  </footer> 
+</body> 
+</html>

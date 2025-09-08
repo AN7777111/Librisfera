@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto | Librisfera</title>
+  <link rel="stylesheet" href="CSS/index.css" />
+  <link rel="stylesheet" href="CSS/contacto.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="Multimedia/IMG/Logo.png" alt="Logo de Librisfera" />
+      <h1>Librisfera</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container contacto-container">
+    <main class="contacto-main">
+      <section class="form-contacto">
+        <h2>Contáctanos</h2>
+        <p>¿Tienes alguna duda, sugerencia o comentario? Escríbenos, nos encantaría leerte.</p>
+        <form action="#" method="post">
+          <label for="nombre">Nombre completo:</label>
+          <input type="text" id="nombre" name="nombre" required />
+
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="asunto">Asunto:</label>
+          <input type="text" id="asunto" name="asunto" required />
+
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+          <button type="submit">Enviar mensaje</button>
+        </form>
+      </section>
+
+      <aside class="info-contacto">
+        <h3>Información de contacto</h3>
+        <p><strong>Correo:</strong> contacto@librisfera.com</p>
+        <p><strong>Teléfono:</strong> +51 987 654 321</p>
+        <p><strong>Dirección:</strong> Av. Imaginaria 123, Arequipa, Perú</p>
+        <p><strong>Horario:</strong> Lunes a Viernes, 9:00 a.m. – 6:00 p.m.</p>
+      </aside>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2025 Librisfera. Todos los derechos reservados.</p>
+    <ul class="footer-links">
+      <li><a href="Multimedia/DOCs/Términos y Condiciones de Uso – Librisfera.pdf">Términos y condiciones</a></li>
+      <li><a href="Multimedia/DOCs/Política de Privacidad – Librisfera.pdf">Política de uso de datos</a></li>
+      <li><a href="Multimedia/DOCs/Libro de Reclamaciones Virtual.pdf">Libro de Reclamaciones</a></li>
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">Instagram</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
