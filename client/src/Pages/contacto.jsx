@@ -1,4 +1,5 @@
-import "./../contacto.css";
+import "../css/index.css";
+import "../css/contacto.css";
 
 export default function Contacto() {
   return (

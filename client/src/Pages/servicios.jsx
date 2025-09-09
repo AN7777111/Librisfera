@@ -1,4 +1,5 @@
-import "./../servicios.css"; // importa el css
+import "../css/index.css";
+import "../css/servicios.css";
 
 export default function Servicios() {
   const servicios = [

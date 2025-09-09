@@ -1,4 +1,5 @@
-import "./../nosotros.css";
+import "../css/index.css";
+import "../css/nosotros.css";
 
 export default function Nosotros() {
   return (

@@ -4,27 +4,27 @@
     "nombre": "El Principito",
     "precio": 25.00,
     "descripcion": "Un clásico de la literatura con enseñanzas profundas.",
-    "imagen": "../multimedia/img/Producto 1.jpg"
+    "imagen": "/Multimedia/IMG/Producto 1.jpg"
   },
   {
     "id": 2,
     "nombre": "Cien Años de Soledad",
     "precio": 35.00,
     "descripcion": "Obra maestra de Gabriel García Márquez.",
-    "imagen": "../multimedia/img/libro5.jpg"
+    "imagen": "/Multimedia/IMG/libro5.jpg"
   },
   {
     "id": 3,
     "nombre": "Don Quijote de la Mancha",
     "precio": 40.00,
     "descripcion": "La novela más importante de la literatura española.",
-    "imagen": "../multimedia/img/Producto 3.jpg"
+    "imagen": "/Multimedia/IMG/Producto 3.jpg"
   },
   {
     "id": 4,
     "nombre": "1984",
     "precio": 30.00,
     "descripcion": "Distopía de George Orwell sobre el control social.",
-    "imagen": "../multimedia/img/Producto 4.jpg"
+    "imagen": "/Multimedia/IMG/Producto 4.jpg"
   }
 ]

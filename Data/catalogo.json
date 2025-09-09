@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "nombre": "La sombra del viento",
+    "autor": "Carlos Ruiz Zafón",
+    "descripcion": "Un homenaje a los libros y a Barcelona.",
+    "imagen": "Multimedia/IMG/libro1.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Sapiens",
+    "autor": "Yuval Noah Harari",
+    "descripcion": "Historia de la humanidad en clave accesible.",
+    "imagen": "Multimedia/IMG/libro2.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "El principito",
+    "autor": "Antoine de Saint-Exupéry",
+    "descripcion": "Poesía, filosofía y ternura en una fábula universal.",
+    "imagen": "Multimedia/IMG/libro3.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "1984",
+    "autor": "George Orwell",
+    "descripcion": "Una crítica feroz a los totalitarismos.",
+    "imagen": "Multimedia/IMG/libro4.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "descripcion": "Realismo mágico latinoamericano en su máxima expresión.",
+    "imagen": "Multimedia/IMG/libro5.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Rayuela",
+    "autor": "Julio Cortázar",
+    "descripcion": "Una obra experimental que rompe esquemas narrativos.",
+    "imagen": "Multimedia/IMG/libro6.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "descripcion": "Una distopía sobre la censura y el poder de los libros.",
+    "imagen": "Multimedia/IMG/libro7.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Ensayo sobre la ceguera",
+    "autor": "José Saramago",
+    "descripcion": "Profundo, filosófico y perturbador. Una alegoría de la sociedad.",
+    "imagen": "Multimedia/IMG/libro8.jpg"
+  },
+  {
+    "id": 9,
+    "nombre": "Crónica de una muerte anunciada",
+    "autor": "Gabriel García Márquez",
+    "descripcion": "Breve, brillante y atrapante desde la primera línea.",
+    "imagen": "Multimedia/IMG/libro9.jpg"
+  },
+  {
+    "id": 10,
+    "nombre": "El hombre en busca de sentido",
+    "autor": "Viktor E. Frankl",
+    "descripcion": "Un testimonio inspirador desde los campos de concentración.",
+    "imagen": "Multimedia/IMG/libro10.jpg"
+  },
+  {
+    "id": 11,
+    "nombre": "La elegancia del erizo",
+    "autor": "Muriel Barbery",
+    "descripcion": "Filosofía, arte y sensibilidad en una historia parisina.",
+    "imagen": "Multimedia/IMG/libro11.jpg"
+  },
+  {
+    "id": 12,
+    "nombre": "La ladrona de libros",
+    "autor": "Markus Zusak",
+    "descripcion": "Narrada por la Muerte, ambientada en la Alemania nazi.",
+    "imagen": "Multimedia/IMG/libro12.jpg"
+  },
+  {
+    "id": 13,
+    "nombre": "La sombra del tirano",
+    "autor": "Mariano Azuela",
+    "descripcion": "Novela que retrata corrupción y abuso de poder en un régimen autoritario.",
+    "imagen": "Multimedia/IMG/libro13.jpg"
+  },
+  {
+    "id": 14,
+    "nombre": "La carretera",
+    "autor": "Cormac McCarthy",
+    "descripcion": "Una novela postapocalíptica minimalista y estremecedora.",
+    "imagen": "Multimedia/IMG/libro14.jpg"
+  },
+  {
+    "id": 15,
+    "nombre": "Breves respuestas a las grandes preguntas",
+    "autor": "Stephen Hawking",
+    "descripcion": "Ciencia explicada con claridad, sin perder profundidad.",
+    "imagen": "Multimedia/IMG/libro15.jpg"
+  },
+  {
+    "id": 16,
+    "nombre": "La tregua",
+    "autor": "Mario Benedetti",
+    "descripcion": "Romance, rutina y melancolía en un solo libro.",
+    "imagen": "Multimedia/IMG/libro16.jpg"
+  },
+  {
+    "id": 17,
+    "nombre": "Trilogía del Baztán (El guardián invisible)",
+    "autor": "Dolores Redondo",
+    "descripcion": "Suspenso con tintes mitológicos del norte de España.",
+    "imagen": "Multimedia/IMG/libro17.jpg"
+  },
+  {
+    "id": 18,
+    "nombre": "Kafka en la orilla",
+    "autor": "Haruki Murakami",
+    "descripcion": "Surrealismo japonés con elementos filosóficos y emocionales.",
+    "imagen": "Multimedia/IMG/libro18.jpg"
+  },
+  {
+    "id": 19,
+    "nombre": "Los juegos del hambre",
+    "autor": "Suzanne Collins",
+    "descripcion": "Juvenil con trasfondo social y político.",
+    "imagen": "Multimedia/IMG/libro19.jpg"
+  },
+  {
+    "id": 20,
+    "nombre": "Los pilares de la Tierra",
+    "autor": "Ken Follett",
+    "descripcion": "Novela histórica monumental con intriga y arquitectura medieval.",
+    "imagen": "Multimedia/IMG/libro20.jpg"
+  }
+]
